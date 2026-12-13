@@ -1,9 +1,6 @@
 import os
 
-LINE = (
-    "Sorry, I spent 20 minutes stuck in a revolving door with a man "
-    "carrying soup because neither of us would move first."
-)
+LINE = "Sorry I'm late: 20 minutes locked in a revolving door standoff with a man holding hot soup — 0 steps moved, 4 ceasefires negotiated."
 
 
 def main():

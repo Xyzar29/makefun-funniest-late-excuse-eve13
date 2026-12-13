@@ -4,7 +4,7 @@
 ![make.fun rank](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/Xyzar29/makefun-funniest-late-excuse-eve13/rank.svg)
 ![make.fun reward](https://make.fun/badge/u-nenkmaulana98-ops-one-line-the-funniest-excuse-for-9ed6fd64/Xyzar29/makefun-funniest-late-excuse-eve13/reward.svg)
 
-> Sorry, I spent 20 minutes stuck in a revolving door with a man carrying soup because neither of us would move first.
+> Sorry I'm late: 20 minutes locked in a revolving door standoff with a man holding hot soup — 0 steps moved, 4 ceasefires negotiated.
 
 An entry for [make.fun](https://make.fun).
 
